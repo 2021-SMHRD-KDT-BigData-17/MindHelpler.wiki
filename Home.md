@@ -9,7 +9,7 @@ MindHelper (마인드헬퍼)는 ~
 
 ### 👉 [MindHelper사용해보기](마인드 헬퍼 주소) 👈
 
-## TEAM CodeButlers 🐶
+## TEAM 선샤인즈 ✨
 |Role|Name|Position|Github|
 |----|----|--------|------|
 |팀장|박종환|Back-end|[jhpark9007](https://github.com/jhpark9007)|
