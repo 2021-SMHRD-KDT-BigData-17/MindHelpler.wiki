@@ -13,4 +13,4 @@
    * [Final App View](https://github.com/https://github.com/2021-SMHRD-KDT-BigData-17/MindHelper/wiki/Final-App-View)
 
 
-* [기술 레퍼런스](https://github.com/https://github.com/2021-SMHRD-KDT-BigData-17/MindHelper/wiki/References)
+* [기술 레퍼런스 / 참고자료](https://github.com/https://github.com/2021-SMHRD-KDT-BigData-17/MindHelper/wiki/References)
