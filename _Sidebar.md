@@ -1,7 +1,7 @@
 * [홈](https://github.com/codestates/MindHelper/wiki)
 
 * 팀
-   * [Worklog](https://github.com/codestates/WalkingDogs/wiki/Worklog)
+   * [Worklog](https://github.com/2021-SMHRD-KDT-BigData-17/MindHelpler/wiki/Worklog)
    * [Team Rule](https://github.com/https://github.com/2021-SMHRD-KDT-BigData-17/MindHelper/wiki/Team-Rule%F0%9F%A4%9E)
 
 * 기획
