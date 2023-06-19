@@ -1,1 +1,1 @@
-![image](https://github.com/2021-SMHRD-KDT-BigData-17/MindHelpler/assets/77482552/4ac077ed-7f5c-4a9a-8c7e-499500c6c375)
+![image](https://cdn.discordapp.com/attachments/1098416296321892412/1120241621917773924/DB_SCHEMA.png)
