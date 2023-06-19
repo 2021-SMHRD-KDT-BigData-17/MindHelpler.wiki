@@ -5,19 +5,27 @@
 <img src="https://img.shields.io/badge/github-jhpark9007-green"/> <br />
 > * role: Team Leader
 > * position: Back-End
-> * stack: 
+> * stack: `JAVA`,`Spring Framework`,`Jsp/Servlet`,`Deep Learning`,`MySQL`
 > <details>
 > <summary>contribution:</summary>
 > <div markdown="1">
 
 ### SR
-- 
-### FE(Front-End)
--
+- 아이디어 구상 및 프로젝트 계획
+- 프로젝트 요구사항 분석 및 정의
+- Github [README.md](http://readme.md/) 및 위키 작성
+- 프로젝트 총괄 및 일정 관리
 ### BE(Back-End)
-- 
+- 일반 회원 CRUD 기능 개발
+- 상담사 CRUD 기능 개발
+- Jsp/Servlet 페이징 처리
+- DB 모델 설계
+- Spring을 활용한 컨트롤러 구현
 ### AI(머신러닝 / 딥러닝)
--
+- AI Hub 안면 이미지 데이터셋 수집
+- 안면 이미지 전처리 (페이스 디텍션, 정규화, 흑백화)
+- CNN 모델 설계
+- 사용자 업로드 이미지 전처리 (페이스 디텍션, 정규화, 흑백화)
 
 > </div>
 > </details>
