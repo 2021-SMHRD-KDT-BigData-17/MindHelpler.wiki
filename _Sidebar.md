@@ -8,7 +8,6 @@
    * [Requirements](https://github.com/2021-SMHRD-KDT-BigData-17/MindHelpler/wiki/Requirements)
    * [DB schema](https://github.com/2021-SMHRD-KDT-BigData-17/MindHelpler/wiki/DB-Schema)
    * [Prototype](https://github.com/2021-SMHRD-KDT-BigData-17/MindHelpler/wiki/Prototype)
-   * [API](https://github.com/2021-SMHRD-KDT-BigData-17/MindHelper/wiki/API-Documents)
    * [Tech Stack](https://github.com/2021-SMHRD-KDT-BigData-17/MindHelper/wiki/Tech-Stack)
    * [Final App View](https://github.com/2021-SMHRD-KDT-BigData-17/MindHelper/wiki/Final-App-View)
 
