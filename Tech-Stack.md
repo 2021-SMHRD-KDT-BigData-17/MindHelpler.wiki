@@ -1,0 +1,1 @@
+![캡쳐](https://cdn.discordapp.com/attachments/1098416296321892412/1121671965225271336/063d8a6bb0530fe5.png)
