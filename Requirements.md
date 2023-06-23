@@ -12,4 +12,4 @@
 
 ## Nightmare
 - 상담사와 1:1 채팅 기능 개발 (Websocket)
-- 감정 공감 챗봇 기능 개발 (Kobert)
+- 감정 공감 챗봇 기능 개발 (Google-Bert)
