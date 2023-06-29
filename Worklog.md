@@ -33,7 +33,7 @@
 ### 조현영(Front-End)
 
 <img src="https://img.shields.io/badge/github-chohyeonyoung-green"/> <br />
-> * role: 
+> * role: 자연어처리(LSTM), 딥러닝, 데이터 전처리
 > * position: Front-End
 > * stack: 
 > <details>
