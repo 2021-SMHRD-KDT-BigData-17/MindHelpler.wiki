@@ -1,1 +1,1 @@
-![image](https://cdn.discordapp.com/attachments/1098416296321892412/1120241621917773924/DB_SCHEMA.png)
+![image](https://cdn.discordapp.com/attachments/913024312733204493/1219825063251939391/DB_SCHEMA.png?ex=660cb59e&is=65fa409e&hm=3c0209e6f28e7d8ab59ffdc426ce79e910d0f711c1b01d97496daf6844fe5cd7&)
