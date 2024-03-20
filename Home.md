@@ -1,7 +1,7 @@
 Welcome to the MindHelpler wiki!
 
 # MindHelper
-![캡쳐](https://cdn.discordapp.com/attachments/1098416296321892412/1120185975977553971/2023-06-19_115734.png)
+![캡쳐](https://cdn.discordapp.com/attachments/913024312733204493/1219825059406020608/dd7b56c822c1640d.png?ex=660cb59d&is=65fa409d&hm=64e392b35c130ad387f37b6337796f2340070f3f654360d7fc4d00c7d76efba3&)
 
 마인드 헬퍼는 딥러닝을 활용해 안면 이미지 인식과 감정일기 그리고 설문을 활용한 텍스트 데이터를 통해 사용자의 감정을 분석하고 개인 맞춤형 상담을 추천하는 서비스를 제공하고 있습니다.
 - [x] 사용자의 안면 이미지를 통해 얼굴에 나타난 감정을 분석해줍니다.
